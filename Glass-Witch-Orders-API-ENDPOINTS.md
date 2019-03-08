@@ -1,0 +1,1 @@
+# List of endpoints in API and their states plus examples of requests
