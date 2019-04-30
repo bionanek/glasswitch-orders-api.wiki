@@ -3,3 +3,4 @@
 https://stackoverflow.com/a/51499620/10620548
 
 If that does not work, it might be necessary to reinstall the MySQL server and select the legacy authentication method:
+![](https://imgur.com/j8COKo1)
